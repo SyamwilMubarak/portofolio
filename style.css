@@ -1,0 +1,79 @@
+*
+{
+	margin: 0;
+	padding: 0;
+	font-family: 'Alfa Slab One', cursive;
+}
+body {
+    background-color: rgba(37, 30, 66, 0.397);
+   
+}
+
+.container-nav{
+    background-color: rgba(37, 30, 66, 0.397);
+ width: 100%;
+ height: 10vh;
+ 
+}
+
+ul{
+    display: flex;
+ justify-content: right;
+ align-items: center;
+}
+
+.container-li{
+    border: 0px solid ;
+    list-style-type: none;
+    padding: 10px;
+    margin : 10px;
+    color: white; 
+}
+
+.a{
+    color: white;
+    text-decoration: none;
+
+}
+b{
+    
+    color: ivory;
+    float: left;
+    text-align: center;
+    margin-top: 20px;
+} 
+
+.footer{
+    position: fixed;
+    left: 0pc;
+    bottom: 0pc;
+    width: 100%;
+    height: 10vh;
+    background-color: black;
+    color: white;
+    text-align: center;
+
+}
+
+.h1{
+color: brown;
+font-size: 100%;
+
+}
+
+.container-conten-gambar{
+    display: flex;
+    justify-content: center;
+}
+
+.gambar{
+    padding: 5px;
+    
+}
+
+.gambar:hover img{
+    
+        transform: scale(1.1);
+        
+}
+
